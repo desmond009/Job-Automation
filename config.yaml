@@ -9,7 +9,7 @@ profile:
   location: India
   linkedin: https://www.linkedin.com/in/vijender-yadav-iiit/
   github: https://github.com/desmond009/
-  website: https://vijender.me
+  website: https://www.vijender.live/
   school: IIIT Dharwad
   degree: B.Tech CSE
   grad_year: 2027
@@ -19,13 +19,13 @@ profile:
 tracks:
   fullstack:
     label: Full-Stack Developer
-    resume: ~/Documents/Resume/Yadav_Vijender_24oct.pdf
+    resume: ~/Documents/Resume/Yadav_Vijender_resume_LATEST.pdf
   fullstack_ai:
     label: Full-Stack + AI Engineer
-    resume: ~/Documents/Resume/Vijender_Yadav_FullStack_AI_Resume.pdf
+    resume: ~/Documents/Resume/Yadav_Vijender_resume_LATEST.pdf
   flutter:
     label: Flutter / Mobile Developer
-    resume: ~/Documents/Resume/Vijender_Yadav_Flutter_Resume.pdf
+    resume: ~/Documents/Resume/Yadav_Vijender_resume_LATEST.pdf
 
 # Filename recruiters see on the attachment, whichever track's PDF is sent.
 attachment_name: Vijender_Yadav_Resume.pdf
